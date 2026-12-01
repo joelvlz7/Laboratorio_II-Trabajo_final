@@ -23,10 +23,10 @@ El proyecto esta organizado de la siguiente forma para poder facilitar la navega
 
 ## Requisitos
 Para poder realizar la toma de datos, ejecutar la simulación y reproducir los resultados necesitas:
-**Arduino Uno**
-**Materiales:** Protoboard, led, resistencia, cables macho-macho/hembra-hembra, 6 LM35, DHT11.
-**Lenguaje:** Python3 o superior
-**Librerías necesarias:** en Python: 'numpy'. 'matplotlib', 'time', en Arduino: 'DHT.h'
+***Arduino Uno**
+***Materiales:** Protoboard, led, resistencia, cables macho-macho/hembra-hembra, 6 LM35, DHT11.
+***Lenguaje:** Python3 o superior
+***Librerías necesarias:** en Python: 'numpy'. 'matplotlib', 'time', en Arduino: 'DHT.h'
 
 ## Ejecución de un caso base
 Para correr la simulación estándar utilizando los datos experimentales de entrada:
@@ -51,5 +51,5 @@ Al terminar la ejecucion el programa creara automaticamente los siguientes archi
 * 'Temvstiem.png': Temperatura en función del tiempo experimental
 
 ## Limitaciones conocidas
-**Condiciones de contorno:** El modelo asume extremos aislados, temperatura constante, generación interna de calor y no contempla pérdidas por convección lateral.
-**Rango de validez:** Los datos experimentales fueron tomados bajo régimen estable, por lo que extrapolar fuera de este rango puede generar inestabilidad numérica.
+***Condiciones de contorno:** El modelo asume extremos aislados, temperatura constante, generación interna de calor y no contempla pérdidas por convección lateral.
+***Rango de validez:** Los datos experimentales fueron tomados bajo régimen estable, por lo que extrapolar fuera de este rango puede generar inestabilidad numérica.
