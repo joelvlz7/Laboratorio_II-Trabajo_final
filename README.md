@@ -32,7 +32,7 @@ Para poder realizar la toma de datos, ejecutar la simulación y reproducir los r
 Para correr la simulación estándar utilizando los datos experimentales de entrada:
 1. Ubicarse en la carpeta de codigos.
 2. En el script solve.py, asignar a la variable 'Archivo' el nombre del archivo .txt, asegurarse que tenga la siguiente estructura:
-* Hora  medida  Temp_amb  Humedad  nodo1  nodo2  nodo3  nodo4  nodo5  nodo6
+* Hora | medida | Temp_amb | Humedad | nodo1 | nodo2 | nodo3 | nodo4 | nodo5 | nodo6
 3. Ejecuta el script main.py
 
 ## Archivos generados
