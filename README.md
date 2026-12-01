@@ -11,6 +11,7 @@ Trabajo_Final
 ├── armado_experimental/   #fotos del proceso de armado
 ├── codigo/                #codigos utilizados
 │   ├── toma_datos.py
+│   ├── toma_datos.ino     #codigo para el Arduino
 │   ├── main.py
 │   ├── parameters.py
 │   ├── solve.py
@@ -20,8 +21,8 @@ Trabajo_Final
 │   ├── Datos_1.txt        #mediciones numero 1
 │   ├── Datos_2.txt        #mediciones numero 2
 │   └── Datos_3.txt        #mediciones numero 3
-├── informe/               #informe del trabajo
-└── resultados/            #resultados obtenidos de la simulación. 
+├── resultados/            #informe del trabajo con el nombre: 'Trabajo_Final.pdf'
+└── informe/               #resultados obtenidos de la simulación. 
 ```
 
 ## Requisitos
