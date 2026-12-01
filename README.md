@@ -9,7 +9,7 @@ El proyecto esta organizado de la siguiente forma para poder facilitar la navega
 Trabajo_Final
 ├── apendice/              #deducciones de algunas formulas/metodos ocupadas
 ├── armado_experimental/   #fotos del proceso de armado
-├── codigo/                #codigos utilizados
+├── codigos/                #codigos utilizados
 │   ├── toma_datos.py
 │   ├── toma_datos.ino     #codigo para el Arduino
 │   ├── main.py
@@ -21,8 +21,8 @@ Trabajo_Final
 │   ├── Datos_1.txt        #mediciones numero 1
 │   ├── Datos_2.txt        #mediciones numero 2
 │   └── Datos_3.txt        #mediciones numero 3
-├── resultados/            #informe del trabajo con el nombre: 'Trabajo_Final.pdf'
-└── informe/               #resultados obtenidos de la simulación. 
+├── resultados/            #resultados obtenidos de la simulación.
+└── informe/               #informe del trabajo con el nombre: 'Trabajo_Final.pdf' 
 ```
 
 ## Requisitos
