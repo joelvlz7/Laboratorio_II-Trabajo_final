@@ -6,8 +6,10 @@ Trabajo final de la materia Laboratorio II de la Facultad de Cs. Exactas de la U
 ## Estructura del repositorio
 El proyecto esta organizado de la siguiente forma para poder facilitar la navegación:
 ```text
-├── apendices/
-├── codigo/
+Trabajo_Final
+├── apendice/              #deducciones de algunas formulas/metodos ocupadas
+├── armado_experimental/   #fotos del proceso de armado
+├── codigo/                #codigos utilizados
 │   ├── toma_datos.py
 │   ├── main.py
 │   ├── parameters.py
@@ -15,10 +17,11 @@ El proyecto esta organizado de la siguiente forma para poder facilitar la navega
 │   ├── graphics.py
 │   └── animation.py
 ├── datos/
-├── imagenes_y_animaciones/
-├── informe/
-├── resultados/
-└── Armado_experimental/
+│   ├── Datos_1.txt        #mediciones numero 1
+│   ├── Datos_2.txt        #mediciones numero 2
+│   └── Datos_3.txt        #mediciones numero 3
+├── informe/               #informe del trabajo
+└── resultados/            #resultados obtenidos de la simulación. 
 ```
 
 ## Requisitos
@@ -31,7 +34,7 @@ Para poder realizar la toma de datos, ejecutar la simulación y reproducir los r
 ## Ejecución de un caso base
 Para correr la simulación estándar utilizando los datos experimentales de entrada:
 1. Ubicarse en la carpeta de codigos.
-2. En el script solve.py, asignar a la variable 'Archivo' el nombre del archivo .txt, asegurarse que tenga la siguiente estructura:
+2. En el script solve.py, asignar a la variable 'Archivo' el nombre del archivo .txt (Datos_2.txt, que se encuentra en la carpeta "datos"), asegurarse que tenga la siguiente estructura:
 * Hora | medida | Temp_amb | Humedad | nodo1 | nodo2 | nodo3 | nodo4 | nodo5 | nodo6
 3. Ejecuta el script main.py
 
